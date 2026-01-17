@@ -1,0 +1,20 @@
+{
+  "name": "poly-copy-trading",
+  "version": "1.1.0",
+  "description": "Polygon mempool copy trading bot (full)",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "ethers": "^6.10.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  },
+  "license": "MIT"
+}
